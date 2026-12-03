@@ -11,7 +11,7 @@
 -- Status ---> Done     -- Reference --> sql/reset_dev_data.sql & sql/insert_test_data.sql
 
 - Step 4 ---> Business Queries                        
--- Status ---> currently In Progress  -- Reference --> file_name.txt
+-- Status ---> Done  -- Reference --> file_name.txt
 
 - Step 5 ---> Data analysis & Reporting               
 -- Status ---> upcoming -- Reference --> file_name.txt
