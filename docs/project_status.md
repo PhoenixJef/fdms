@@ -9,16 +9,15 @@
 - Learn COUNT()
 - Learn GROUP BY
 - Learn ORDER BY
--
+- Derives queries
+- Business_queries.sql created
 
 ## Current Step 
-Step 4: Query Development --- In Progress 
-- Derive Business queries 
-- Create business_queries.sql
+- Build mission reports
 
 ## Next tasks
 
-- Build mission reports
+
 
 ## Session summary 
 
@@ -26,6 +25,7 @@ Learned:
 - COUNT()
 - GROUP BY 
 - ORDER BY
+- Query development process
 
 Practiced:
 - Multi-table JOINs
